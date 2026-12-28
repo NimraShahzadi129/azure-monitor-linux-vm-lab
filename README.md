@@ -18,9 +18,10 @@ This project demonstrates how to monitor a Linux virtual machine using Azure Mon
 - Data Collection Rules (DCR)
 - Azure Monitor Alerts
 - Action Groups
-
+  
 ## Documentation
-See the [azure-monitor-linux-vm-lab] for the practical steps and screenshots.
+See the [Azure Monitor Lab Manual](
+azure-monitor-linux-vm-lab.pdf) for practical steps and screenshots.
 
 ## Skills Demonstrated
 Azure Monitor · Linux VM Monitoring · Log Analytics · KQL · Alert Configuration · Azure Resource Management
